@@ -1,0 +1,12 @@
+{
+  "name": "サッカーイベントログ",
+  "short_name": "試合イベントログ",
+  "description": "観戦中にタップだけでイベントと試合時刻を記録",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
